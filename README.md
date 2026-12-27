@@ -1,4 +1,4 @@
-# Yarraledger
+# Yarraledger: Melbourne house prices analysed
 
 What drives house prices in Melbourne, and which patterns survive a closer look? This notebook cleans 34,857 property sales from 2016 to 2018 and tests each finding before trusting it.
 
